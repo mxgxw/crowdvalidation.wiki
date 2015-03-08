@@ -2,7 +2,7 @@
 [![Video tutorial](http://img.youtube.com/vi/3kbDVurujuM/0.jpg)](http://www.youtube.com/watch?v=3kbDVurujuM) 
 
 ## Instalación
-Los siguiente pasos describen como instalar el sistema en cualquier sistema operativo, MAC, Windows y Linux, utilizando para ello [Vagrant](https://www.vagrantup.com/) y [Virtualbox](https://www.virtualbox.org/) de esta forma no sera necesario que instales nada más que lo básico, sin tener que montar servidor web o de BD en tu computadora.
+Los siguiente pasos describen como instalar el sistema en cualquier sistema operativo, MAC, Windows y Linux, utilizando para ello [Vagrant](https://www.vagrantup.com/) y [Virtualbox](https://www.virtualbox.org/) de esta forma no sera necesario que instales nada más que lo básico, sin tener que montar servidor web o de BD en tu computadora ya que Vagrant lo hará por ti.
 
 ### Paso 1: Instalación de programas
 Instalar Vagrant, se puede descargar del siguiente sitio:
