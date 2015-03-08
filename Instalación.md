@@ -46,3 +46,14 @@ Puedes editar el fichero con nano o tu editor favorito:
 sudo nano /etc/nginx/sites-available/default
 ```
 y agrega a root un `app` mas osea quedaría así `root /vagrant/app/app/webroot;` guarda y reinicia nginx `sudo service nginx restart`
+
+### Errores
+Hay que crear los siguientes directorios que son necesarios para CakePHP:
+/vagrant/app/app/tmp/cache
+/vagrant/app/app/tmp/cache/persistent
+/vagrant/app/app/tmp/cache/models
+
+```bash
+mkdir -p /vagrant/app/app/tmp/cache/persistent
+mkdir -p /vagrant/app/app/tmp/cache/models
+```
