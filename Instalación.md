@@ -27,7 +27,7 @@ https://github.com/cakephp/cakephp/tags
 
 Descomprimir CakePHP, esto creara un directorio llamado como la versión 2.x.x cambia el nombre a app dentro del mismo directorio donde esta vagrant (contemos).
 
-### Trabajado con el repositorio
+### Trabajando con el repositorio
 Hay que crear un fork para que puedas commitear tus cambios y luego hacer pull request.
 Clona tu fork.
 Entra a tu fork y cambiare de branch a `contemos2015`.
