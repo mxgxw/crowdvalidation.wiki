@@ -13,7 +13,7 @@ https://www.virtualbox.org/wiki/Downloads
 
 ### Paso 2: Montar la box de vagrant
 Hay que tener instalado git y clonar el siguiente repositorio que contendrá las instrucciones para crear una maquina virtual en Virtualbox instalado todos los recursos necesarios con ayuda de vagrant.
-El Comando es el siguiente:
+El comando es el siguiente:
 ```bash
 git clone https://github.com/FriendsOfCake/vagrant-chef contemos
 ```
@@ -25,7 +25,7 @@ vagrant up
 Descarga la ultima versión de CakePHP 2.x la puedes encontrar en el siguiente enlace:
 https://github.com/cakephp/cakephp/tags
 
-Descomprimir CakePHP, esto creara un directorio llamado como la versión 2.x.x cambia el nombre a app dentro del mismo directorio donde esta vagrant (contemos).
+Descomprimir CakePHP, esto creara un directorio llamado como la versión cakephp-2.x.x cambia el nombre a app dentro del mismo directorio donde esta vagrant (contemos).
 
 ### Trabajando con el repositorio
 Hay que crear un fork para que puedas commitear tus cambios y luego hacer pull request.
