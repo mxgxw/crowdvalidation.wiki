@@ -32,9 +32,24 @@ Hay que crear un fork para que puedas commitear tus cambios y luego hacer pull r
 Clona tu fork.
 Entra a tu fork y cambiare de branch a `contemos2015`.
 
-Elimina el directorio dentro de CakePHP llamado `app` y mueve el directorio `app` que esta dentro tu fork a CakePHP osea al folder app quedado `app/app`.
+Elimina el directorio dentro de CakePHP llamado `app` y mueve el directorio `app` que esta dentro tu fork a CakePHP ósea al folder app quedado `app/app`.
 
-Mueve el directorio .git dentro de CakePHP osea dentro de `app`.
+Mueve el directorio .git dentro de CakePHP ósea dentro de `app`.
+
+Para ver cambios de los archivos solo de app editar el siguiente archivo `.git/info/exclude` y agregarle esto:
+```
+app/Console/cake.bat
+.htaccess
+.travis.yml
+CONTRIBUTING.md
+README.md
+app/webroot/src/
+build.properties
+build.xml
+composer.json
+index.php
+lib/
+```
 
 ### Editando nginx dentro de vagrant
 Para entrar dentro de vagrant se hace utilizando el siguiente comando
@@ -45,7 +60,7 @@ Puedes editar el fichero con nano o tu editor favorito:
 ```bash
 sudo nano /etc/nginx/sites-available/default
 ```
-y agrega a root un `app` mas osea quedaría así `root /vagrant/app/app/webroot;` guarda y reinicia nginx `sudo service nginx restart`
+y agrega a root un `app` mas ósea quedaría así `root /vagrant/app/app/webroot;` guarda y reinicia nginx `sudo service nginx restart`
 
 ### Errores
 Hay que crear los siguientes directorios que son necesarios para CakePHP:
